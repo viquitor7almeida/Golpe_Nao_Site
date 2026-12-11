@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Golpe Não!">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2a2442" />
+      <stop offset="1" stop-color="#151222" />
+    </linearGradient>
+    <linearGradient id="shield" x1="16" y1="12" x2="48" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#e5dcff" />
+      <stop offset="1" stop-color="#b7a4ef" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#bg)" />
+  <path
+    d="M32 10.5 48 16v11.4c0 10.9-6.6 19.4-16 23.6-9.4-4.2-16-12.7-16-23.6V16l16-5.5Z"
+    fill="url(#shield)"
+  />
+  <path
+    d="m23.8 31.6 5.4 5.4L40.4 25"
+    fill="none"
+    stroke="#171326"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
