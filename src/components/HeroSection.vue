@@ -98,11 +98,6 @@
           <Icon icon="solar:shield-check-bold-duotone" class="icon" />
           Confirme antes de agir
         </div>
-
-        <div class="float-badge float-badge--culture">
-          <Icon icon="solar:masks-bold-duotone" class="icon" />
-          Para quem vive cultura
-        </div>
       </div>
     </div>
   </section>
